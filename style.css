@@ -1,0 +1,132 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #ffe5e5;
+  transition: background 0.6s ease;
+  padding: 1rem;
+}
+
+body.work {
+  background: #ffe5e5;
+}
+
+body.break {
+  background: #e5ffe5;
+}
+
+.app {
+  background: #ffffff;
+  padding: 3rem 4rem;
+  border-radius: 16px;
+  box-shadow: 0 12px 32px rgba(0, 0, 0, 0.12);
+  text-align: center;
+  min-width: 320px;
+}
+
+h1 {
+  font-size: 1.4rem;
+  color: #2d3436;
+  margin-bottom: 1.5rem;
+  letter-spacing: 1px;
+}
+
+.mode {
+  font-size: 1rem;
+  text-transform: uppercase;
+  letter-spacing: 3px;
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+}
+
+body.work .mode {
+  color: #d63031;
+}
+
+body.break .mode {
+  color: #00b894;
+}
+
+.timer {
+  font-size: 5rem;
+  font-weight: 700;
+  color: #2d3436;
+  margin: 1rem 0 2rem;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 2px;
+}
+
+.controls {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+button {
+  font-size: 1rem;
+  padding: 0.75rem 2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  font-family: inherit;
+  transition: transform 0.1s ease, background 0.2s ease, box-shadow 0.2s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+}
+
+button:hover {
+  transform: translateY(-2px);
+}
+
+button:active {
+  transform: translateY(0);
+}
+
+#startPause {
+  background: #0984e3;
+  color: #ffffff;
+}
+
+#startPause:hover {
+  background: #0770c2;
+}
+
+#reset {
+  background: #dfe6e9;
+  color: #2d3436;
+}
+
+#reset:hover {
+  background: #b2bec3;
+}
+
+.counter {
+  color: #636e72;
+  font-size: 1rem;
+}
+
+#count {
+  font-weight: 700;
+  color: #2d3436;
+  font-size: 1.25rem;
+  margin-left: 0.25rem;
+}
+
+@media (max-width: 480px) {
+  .app {
+    padding: 2rem 1.5rem;
+  }
+  .timer {
+    font-size: 4rem;
+  }
+}
